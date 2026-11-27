@@ -39,9 +39,9 @@ On your phone, use your computer's local IP on the same wifi, for example `http:
 
 ## Group roles
 
-- **Mahmood** — concept, API, publishing
-- **Mohamad** — layout, CSS, slides
-- **Haniyyah** — JavaScript, media, credits, video
+- **Mahmood** - concept, API, publishing
+- **Mohamad** - layout, CSS, slides
+- **Haniyyah** - JavaScript, media, credits, video
 
 ## Files
 
